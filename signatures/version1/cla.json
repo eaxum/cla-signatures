@@ -1,3 +1,12 @@
 {
-   "signedContributors": []
+  "signedContributors": [
+    {
+      "name": "Taiwofolu",
+      "id": 11430079,
+      "comment_id": 7548108664,
+      "created_at": "2026-12-09T10:31:58Z",
+      "repoId": 1051582210,
+      "pullRequestNo": 20
+    }
+  ]
 }
